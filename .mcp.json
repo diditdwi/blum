@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vps-ssh": {
+      "type": "http",
+      "url": "https://guests-assistance-postposted-dirt.trycloudflare.com/mcp",
+      "headers": {
+        "Authorization": "Bearer _KSMlw_Nu0LbGV18p5g-5Iyj13w7mK2A0u1QO_00MP4"
+      }
+    }
+  }
+}
